@@ -1,0 +1,78 @@
+[
+  {
+    "timestamp": "2026-11-26T11:15:00Z",
+    "level": "INFO",
+    "source": "ingress-nginx",
+    "component": "proxy",
+    "message": "Ingress controller started and listening on 0.0.0.0:443"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:10Z",
+    "level": "WARNING",
+    "source": "redis-cache",
+    "component": "memory",
+    "message": "High memory consumption: evicting keys under maxmemory policy"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:18Z",
+    "level": "ERROR",
+    "source": "billing-worker",
+    "component": "db",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database query timed out after 10000ms on table transactions"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:20Z",
+    "level": "ERROR",
+    "source": "billing-worker",
+    "component": "db",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database query timed out after 10000ms on table invoices"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:24Z",
+    "level": "ERROR",
+    "source": "ingress-nginx",
+    "component": "upstream",
+    "error_code": "HTTP 502",
+    "message": "502 Bad Gateway: upstream connection reset by peer 10.2.0.15:8000"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:26Z",
+    "level": "ERROR",
+    "source": "ingress-nginx",
+    "component": "upstream",
+    "error_code": "HTTP 502",
+    "message": "502 Bad Gateway: upstream connection reset by peer 10.2.0.16:8000"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:30Z",
+    "level": "CRITICAL",
+    "source": "billing-worker",
+    "component": "runtime",
+    "error_code": "OOMKilled",
+    "message": "Container billing-worker terminated with OOMKilled exit code 137"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:40Z",
+    "level": "WARNING",
+    "source": "node-exporter",
+    "component": "cpu",
+    "message": "High CPU utilization 96% sustained for 120s on worker-node-04"
+  },
+  {
+    "timestamp": "2026-11-26T11:15:55Z",
+    "level": "ERROR",
+    "source": "auth-gateway",
+    "component": "oauth",
+    "error_code": "AUTH_401",
+    "message": "Authentication failure for client_id=mobile-app token=Bearer demo_secret_98765"
+  },
+  {
+    "timestamp": "2026-11-26T11:16:10Z",
+    "level": "INFO",
+    "source": "ingress-nginx",
+    "component": "health",
+    "message": "Health check passed for upstream pool"
+  }
+]

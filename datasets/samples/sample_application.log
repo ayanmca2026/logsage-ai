@@ -1,0 +1,20 @@
+2026-11-26 09:00:01 INFO auth-service: Auth service initialized and listening on port 8080
+2026-11-26 09:00:05 INFO api-gateway: Health check completed successfully (status=200)
+2026-11-26 09:00:12 DEBUG cache-worker: Cache hit for session key usr_4812
+2026-11-26 09:01:03 WARNING memory-monitor: High memory consumption detected on worker-02 (84% RSS)
+2026-11-26 09:01:15 ERROR db-connector: Database connection refused on primary host 10.0.14.22:5432
+2026-11-26 09:01:17 ERROR db-connector: Database connection refused on primary host 10.0.14.23:5432
+2026-11-26 09:01:20 ERROR db-connector: Database connection refused on primary host 10.0.14.24:5432
+2026-11-26 09:01:25 ERROR payment-api: Upstream gateway timed out after 5000ms for order_id=ORD-9912
+2026-11-26 09:01:28 ERROR payment-api: Upstream gateway timed out after 5000ms for order_id=ORD-9913
+2026-11-26 09:01:32 WARNING auth-service: Rate limit threshold approached from 192.168.10.45
+2026-11-26 09:01:35 ERROR auth-service: Invalid token rejected for user_id=7741 Bearer secret_demo_token_xyz
+2026-11-26 09:01:40 CRITICAL worker-02: Out of memory (OOM) killer invoked for process python3 pid=4120
+2026-11-26 09:01:42 CRITICAL db-connector: Circuit breaker open - database down after 5 consecutive failures
+2026-11-26 09:02:10 INFO api-gateway: Retrying health check on worker-01
+2026-11-26 09:02:25 WARNING db-connector: Slow query detected on table log_entries (1420ms)
+2026-11-26 09:02:40 ERROR network-proxy: Connection reset by peer while reading from upstream 10.0.8.11:8000
+2026-11-26 09:02:45 ERROR network-proxy: Connection reset by peer while reading from upstream 10.0.8.12:8000
+2026-11-26 09:03:00 INFO scheduler: Scheduled background cleanup completed in 120ms
+2026-11-26 09:03:15 CRITICAL storage-node: Disk full - no space left on device /var/lib/logsage
+2026-11-26 09:03:30 INFO api-gateway: Cluster status stabilized and ready

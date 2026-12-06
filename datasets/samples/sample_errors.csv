@@ -1,0 +1,13 @@
+timestamp,level,source,component,error_code,message
+2026-11-26T10:00:02Z,INFO,orders-api,router,,Order service started and ready to accept traffic
+2026-11-26T10:00:15Z,WARNING,orders-api,pool,WARN_POOL,Connection pool exhausted warning: 18 of 20 connections active
+2026-11-26T10:00:20Z,ERROR,orders-api,postgres,OperationalError,OperationalError: could not connect to server: Connection refused on port 5432
+2026-11-26T10:00:22Z,ERROR,orders-api,postgres,OperationalError,OperationalError: could not connect to server: Connection refused on port 5432
+2026-11-26T10:00:24Z,ERROR,orders-api,postgres,OperationalError,OperationalError: could not connect to server: Connection refused on port 5432
+2026-11-26T10:00:30Z,ERROR,checkout-svc,http-client,HTTP 504,HTTP 504 Gateway Timeout calling billing service after 3000ms
+2026-11-26T10:00:32Z,ERROR,checkout-svc,http-client,HTTP 500,HTTP 500 Internal Server Error unhandled KeyError: 'invoice_id'
+2026-11-26T10:00:38Z,CRITICAL,checkout-svc,worker,OOM,Out of memory exception during batch invoice export
+2026-11-26T10:00:45Z,WARNING,auth-proxy,jwt,,High latency verifying token signature (820ms)
+2026-11-26T10:00:50Z,ERROR,auth-proxy,jwt,HTTP 401,Unauthorized access attempt with expired JWT for user_id=501
+2026-11-26T10:01:05Z,INFO,orders-api,health,,Health check succeeded
+2026-11-26T10:01:15Z,DEBUG,orders-api,cache,,Cache miss for catalog_item_102
