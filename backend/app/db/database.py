@@ -30,7 +30,7 @@ def build_engine(database_url: str | None = None):
         max_overflow=10,
         pool_recycle=300,
         pool_timeout=30,
-        connect_args={"connect_timeout": 10},
+        connect_args={"connect_timeout": 15},
     )
 
 

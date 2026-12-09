@@ -1,0 +1,49 @@
+name: Sync Backend to Hugging Face Space
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "Dockerfile"
+      - "backend/**"
+      - "ml/**"
+      - ".dockerignore"
+
+jobs:
+  sync-to-hf:
+    runs-on: ubuntu-latest
+    if: ${{ vars.HF_SPACE_ID != '' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Add Hugging Face Space YAML metadata to README
+        run: |
+          cat <<'EOF' > /tmp/hf_readme.md
+          ---
+          title: LogSage AI Backend
+          emoji: 🔍
+          colorFrom: blue
+          colorTo: indigo
+          sdk: docker
+          app_port: 7860
+          ---
+
+          EOF
+          cat README.md >> /tmp/hf_readme.md
+          mv /tmp/hf_readme.md README.md
+
+      - name: Push to Hugging Face Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_SPACE_ID: ${{ vars.HF_SPACE_ID }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: inject HF Spaces Docker metadata"
+          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE_ID}" HEAD:main
