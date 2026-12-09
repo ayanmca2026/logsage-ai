@@ -79,7 +79,7 @@ class Settings(BaseSettings):
     def normalize_database_url(cls, value: str | None) -> str:
         if not value:
             return "postgresql+psycopg2://logsage:logsage_dev@localhost:5432/logsage_db"
-        url = value.strip()
+        url = value.strip().strip('"').strip("'")
         if url.startswith("postgres://"):
             return "postgresql+psycopg2://" + url[len("postgres://") :]
         if url.startswith("postgresql://"):
