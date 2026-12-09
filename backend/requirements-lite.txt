@@ -1,0 +1,24 @@
+# Lightweight backend requirements for 512 MB RAM free hosting (Render Free + Neon + Vercel)
+# Keeps Isolation Forest ML, Drain3, FAISS, ReportLab, and Gemini/OpenAI HTTP client,
+# while omitting sentence-transformers/PyTorch so runtime stays well under 512 MB RAM.
+# Pairs with EMBEDDING_MODEL_NAME=hash in EmbeddingService.
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+email-validator>=2.2.0
+sqlalchemy>=2.0.35
+alembic>=1.13.3
+psycopg2-binary>=2.9.9
+PyJWT>=2.9.0
+bcrypt>=4.1.2
+python-multipart>=0.0.12
+pandas>=2.2.2
+numpy>=1.26.4,<2.1.0
+scikit-learn>=1.5.2
+joblib>=1.4.2
+drain3>=0.9.11
+faiss-cpu>=1.8.0
+langchain-text-splitters>=0.3.0
+httpx>=0.27.2
+reportlab>=4.2.5
